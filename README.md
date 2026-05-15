@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Chaitanya V 👋
 
-<!--
-**ChaitanyaV-devops/ChaitanyaV-devops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DevOps Engineer** | AWS · Kubernetes · Terraform · Jenkins | Bengaluru
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I build
+- End-to-end **CI/CD pipelines** — cut release time by ~30%
+- **Kubernetes** production clusters with HPA, Helm, GitOps
+- **Terraform** modules for reusable AWS infrastructure
+- **Observability** stacks with Prometheus + Grafana
+
+## 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/chaitanya-devops)
